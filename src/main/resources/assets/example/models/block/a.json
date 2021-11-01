@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "example:blocks/a",
+    "up": "example:blocks/a",
+    "north": "example:blocks/a",
+    "east": "example:blocks/a",
+    "south": "example:blocks/a",
+    "west": "example:blocks/a",
+    "particle": "example:blocks/a"
+  }
+}
